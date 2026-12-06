@@ -1,0 +1,44 @@
+---
+title: "100 Things in This Lifetime"
+---
+
+- [x] Get lost and found.
+- [x] Learn to love and be loved.
+- [x] Allow myself to get lost.
+- [x] Learn a skill (photography).
+- [x] Do something beyond my current limits.
+- [x] Do one solo trip.
+- [x] Build an independent life in another country.
+- [ ] Be a fitter version of myself.
+- [ ] Do a solo trip to another country.
+- [ ] Build a company of my own.
+- [ ] Give a TEDx talk.
+- [ ] Publish a book of my photographs.
+- [ ] Take my parents on their dream trip.
+- [ ] Own a home surrounded by nature.
+- [ ] Fly in a hot-air balloon.
+- [ ] Sail on a ship as part of the crew.
+- [ ] Earn my first million.
+- [ ] Write and publish a book.
+- [ ] Learn a piece of music well enough to perform it for people.
+- [ ] Visit every continent.
+- [x] Forgive someone for real, out loud.
+- [ ] Build something with my own hands that still exists years later — a legacy.
+- [ ] Learn the story of someone I would normally overlook.
+- [ ] Bury something I love on purpose.
+- [ ] Take my parents to Hajj or Umrah.
+- [ ] Build a house myself.
+- [ ] Learn a skill that scares me.
+- [ ] Reach a stable version of myself — not sliding back, not chasing more.
+- [ ] Catch two sunrises or sunsets in one day.
+- [ ] Experience something science fiction made me dream about as a kid.
+- [ ] Witness the Northern Lights.
+- [ ] Complete something I once abandoned.
+- [ ] Visit space.
+- [ ] Discover or invent something.
+- [ ] Return somewhere after years and rediscover it.
+- [ ] Live through an apocalyptic event, should one ever occur.
+- [ ] Rediscover a part of myself I thought I had lost.
+- [ ] Experience a day where the sun never sets or never rises.
+- [ ] Experience a culture fundamentally different from my own.
+- [ ] Make a dream come true for someone without them ever knowing it was me.
