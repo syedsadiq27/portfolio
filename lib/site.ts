@@ -27,7 +27,7 @@ export const site = {
   description: "Software engineer, builder, and curious explorer of how things work.",
   tagline: "Software engineer, builder, and curious explorer of how things work.",
   email: "mailme.syedsadiq@gmail.com",
-  url: "https://example.com", // your site's address once it's live (used in the RSS feed)
+  url: "https://syed-sadiq.netlify.app",
   showDrafts: false, // list unpublished draft posts on the Blogs page
   photo: "/profile.jpg",
   nav: [
